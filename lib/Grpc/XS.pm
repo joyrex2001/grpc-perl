@@ -39,7 +39,7 @@ L<Google::ProtocolBuffers::Dynamic>
 
 =cut
 
-our $VERSION = '0.38';
+our $VERSION = '0.39';
 
 XSLoader::load(__PACKAGE__, $VERSION );
 
